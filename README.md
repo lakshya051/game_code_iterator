@@ -23,7 +23,7 @@ A free, locally-hosted tool that helps game developers improve code through AI-a
 
 ```bash
 # Clone the repository
-git clone https://github.com/Nachiketa-Singamsetty/game-code-iterator.git
+git clone [text](https://github.com/lakshya051/game_code_iterator)
 cd game-code-iterator
 
 # Activate the existing virtual environment
